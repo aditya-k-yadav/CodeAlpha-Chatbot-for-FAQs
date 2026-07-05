@@ -87,7 +87,7 @@ CodeAlpha_FAQChatbot/
 ---
 ## 📜 License
 
-This project is open source and free to use for learning purposes.
+MIT
 
 
 ## ⭐ If you like this project
